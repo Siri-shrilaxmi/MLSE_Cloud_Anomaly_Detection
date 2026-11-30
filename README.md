@@ -226,9 +226,9 @@ The models were developed using datasets relevant to cloud infrastructure monito
 
 The project draws on the following research datasets:
 
-- **RS-ANOMIC:** Infrastructure and resource anomaly data.
+- **RE2-OB:** Infrastructure and resource anomaly data.
 - **RE2-OB:** Online Boutique microservice traces and service interaction data.
-- **RCAEval:** Application-level microservice fault and anomaly data.
+- **Self created based on patterns available in RE2-OB:** Application-level microservice fault and anomaly data.
 
 The datasets are not bundled with this repository. Please refer to their original publications and dataset repositories for access, licensing, and usage conditions.
 
