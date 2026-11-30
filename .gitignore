@@ -1,0 +1,167 @@
+@'
+# Python and development environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+*.log
+*.tmp
+*.bak
+
+# Runtime logs, captures, datasets and historical evidence
+/logs/
+/historical_evidence/
+/mlse_live_capture_*/
+/runtime_backup_*/
+*.csv
+*.pkl
+*.pickle
+*.jsonl
+*.prom
+*.sqlite
+*.sqlite3
+
+# Layer 1: exclude all training datasets and generated features
+/mlse/layer1_infrastructure/data/
+
+# Layer 2: exclude datasets and generated results,
+# but retain the files required by runtime/models.py
+/mlse/layer2_infrastructure/data/*
+!/mlse/layer2_infrastructure/data/processed/
+/mlse/layer2_infrastructure/data/processed/*
+!/mlse/layer2_infrastructure/data/processed/feature_manifest.json
+!/mlse/layer2_infrastructure/data/processed/layer2_service_rf_tuned.joblib
+!/mlse/layer2_infrastructure/data/processed/layer2_service_graphsage_tuned.pt
+!/mlse/layer2_infrastructure/data/processed/layer2_service_graphsage_tuned_scaler.joblib
+
+# Layer 3: exclude training data and generated experiment outputs.
+# Retain only the paired inference models from the experiment
+# currently selected by the runtime.
+ /mlse/layer3_infrastructure/layer3_data/*
+!/mlse/layer3_infrastructure/layer3_data/processed/
+/mlse/layer3_infrastructure/layer3_data/processed/*
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/
+/mlse/layer3_infrastructure/layer3_data/processed/model_results/*
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/
+/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/*
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/layer3_hgb_session_pipeline.joblib
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/
+/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/*
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/tinybert_session_metrics.json
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/
+/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/*
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/config.json
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/model.safetensors
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/special_tokens_map.json
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/tokenizer.json
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/tokenizer_config.json
+!/mlse/layer3_infrastructure/layer3_data/processed/model_results/tinybert_experiment_20261109T153242Z/tinybert_session_model/model/vocab.txt
+
+/mlse/layer3_infrastructure/scripts/build_layer3_dataset.py
+/mlse/layer3_infrastructure/scripts/inject_layer3_anomalies.py
+/mlse/layer3_infrastructure/scripts/train_layer3.py
+/mlse/layer3_infrastructure/scripts/train_layer3_2.py
+/mlse/live_integration_v2/config/re2ob_topology.json
+
+# Historical build reports and generated diagnostics
+/BUILD_VERIFICATION*.md
+/CORRECTIVE_RELEASE_NOTES*.md
+/LIVE_CAPTURE_FINDINGS.md
+/RELEASE_MANIFEST.txt
+/TEST_RESULTS*.txt
+/V14_CORRECTIONS.md
+/V15_1_HOTFIX.md
+/V15_DEMO_TIMING_AND_REPLAY.md
+/VERIFICATION_REPORT.md
+/CAPTURE_PARITY*.json
+/MODEL_ANOMALY_REPLAY_REPORT.json
+
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and generated runtime data
+logs/
+runtime_data/
+runtime/
+*.log
+
+# Development and training-validation utilities
+scripts/replay_capture_parity.py
+scripts/replay_model_anomaly_samples.py
+scripts/restore_model_artifacts.ps1
+
+# Tests are not required for deployment
+tests/
+# Exclude Layer 3 experiment outputs except deployed inference artifacts
+mlse/layer3_infrastructure/layer3_data/processed/model_results/*/tinybert_session_metrics.json
+mlse/layer3_infrastructure/layer3_data/processed/model_results/*/training_metrics.json
+mlse/layer3_infrastructure/layer3_data/processed/model_results/*/evaluation*.json
+mlse/layer3_infrastructure/layer3_data/processed/model_results/*/results*.csv
+
+# Test suite
+tests/
+
+# Development and model-validation scripts
+scripts/replay_capture_parity.py
+scripts/replay_model_anomaly_samples.py
+scripts/restore_model_artifacts.ps1
+
+
+*.tmp
+*.sqlite
+*.sqlite3
+*.db
+
+# Dataset and generated training data
+**/datasets/
+**/dataset/
+**/raw/
+**/interim/
+**/training_data/
+**/generated_data/
+**/processed/**/*.csv
+**/processed/**/*.parquet
+**/processed/**/*.pkl
+
+# Training and dataset-building source code
+source_training/
+mlse/layer1_infrastructure/scripts/
+mlse/layer2_infrastructure/scripts/
+mlse/layer3_infrastructure/scripts/
+
+# Training outputs and experiment reports
+**/model_results/**/metrics*.json
+**/model_results/**/*metrics*.json
+**/model_results/**/*.csv
+**/model_results/**/*.log
+
+# Local notes and temporary files
+queris.txt
+*.bak
+*.old
+'@ | Set-Content -Encoding utf8 .gitignore

@@ -1,0 +1,984 @@
+{
+  "schema_version": "layer2-service-network-node-v4",
+  "builder_version": "4.1",
+  "source": "layer2_infrastructure\\data\\re2ob_pyg\\raw\\re2ob_pyg.pkl",
+  "topology": "live_integration_v2\\config\\re2ob_topology.json",
+  "services": [
+    "adservice",
+    "cartservice",
+    "checkoutservice",
+    "currencyservice",
+    "emailservice",
+    "frontendservice",
+    "paymentservice",
+    "productcatalogservice",
+    "recommendationservice",
+    "shippingservice"
+  ],
+  "edges": [
+    {
+      "source": "checkoutservice",
+      "target": "cartservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "currencyservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "emailservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "paymentservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "productcatalogservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "shippingservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "adservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "cartservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "checkoutservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "currencyservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "productcatalogservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "recommendationservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "shippingservice"
+    },
+    {
+      "source": "recommendationservice",
+      "target": "productcatalogservice"
+    }
+  ],
+  "feature_count": 58,
+  "base_features": [
+    "network_receive_bytes_per_sec",
+    "network_transmit_bytes_per_sec",
+    "network_total_bytes_per_sec",
+    "network_receive_share",
+    "network_receive_delta_bytes_per_sec",
+    "network_transmit_delta_bytes_per_sec",
+    "network_total_delta_bytes_per_sec",
+    "network_receive_change_per_sec",
+    "network_transmit_change_per_sec",
+    "network_total_change_per_sec",
+    "network_receive_previous_mean_deviation",
+    "network_transmit_previous_mean_deviation",
+    "network_total_previous_mean_deviation",
+    "topology_in_degree",
+    "topology_out_degree",
+    "neighbor_network_receive_mean",
+    "neighbor_network_transmit_mean",
+    "neighbor_network_total_mean",
+    "network_receive_to_neighbor_ratio",
+    "network_transmit_to_neighbor_ratio",
+    "network_total_to_neighbor_ratio"
+  ],
+  "local_temporal_features": [
+    "network_receive_bytes_per_sec",
+    "network_transmit_bytes_per_sec",
+    "network_total_bytes_per_sec",
+    "network_receive_share",
+    "network_receive_delta_bytes_per_sec",
+    "network_transmit_delta_bytes_per_sec",
+    "network_total_delta_bytes_per_sec",
+    "network_receive_change_per_sec",
+    "network_transmit_change_per_sec",
+    "network_total_change_per_sec",
+    "network_receive_previous_mean_deviation",
+    "network_transmit_previous_mean_deviation",
+    "network_total_previous_mean_deviation"
+  ],
+  "graph_features": [
+    "topology_in_degree",
+    "topology_out_degree",
+    "neighbor_network_receive_mean",
+    "neighbor_network_transmit_mean",
+    "neighbor_network_total_mean",
+    "network_receive_to_neighbor_ratio",
+    "network_transmit_to_neighbor_ratio",
+    "network_total_to_neighbor_ratio"
+  ],
+  "rolling_features": [
+    "network_receive_bytes_per_sec_rolling_mean_3",
+    "network_receive_bytes_per_sec_rolling_std_3",
+    "network_receive_bytes_per_sec_rolling_max_3",
+    "network_receive_bytes_per_sec_rolling_mean_6",
+    "network_receive_bytes_per_sec_rolling_std_6",
+    "network_receive_bytes_per_sec_rolling_max_6",
+    "network_receive_bytes_per_sec_rolling_mean_12",
+    "network_receive_bytes_per_sec_rolling_std_12",
+    "network_receive_bytes_per_sec_rolling_max_12",
+    "network_transmit_bytes_per_sec_rolling_mean_3",
+    "network_transmit_bytes_per_sec_rolling_std_3",
+    "network_transmit_bytes_per_sec_rolling_max_3",
+    "network_transmit_bytes_per_sec_rolling_mean_6",
+    "network_transmit_bytes_per_sec_rolling_std_6",
+    "network_transmit_bytes_per_sec_rolling_max_6",
+    "network_transmit_bytes_per_sec_rolling_mean_12",
+    "network_transmit_bytes_per_sec_rolling_std_12",
+    "network_transmit_bytes_per_sec_rolling_max_12",
+    "network_total_bytes_per_sec_rolling_mean_3",
+    "network_total_bytes_per_sec_rolling_std_3",
+    "network_total_bytes_per_sec_rolling_max_3",
+    "network_total_bytes_per_sec_rolling_mean_6",
+    "network_total_bytes_per_sec_rolling_std_6",
+    "network_total_bytes_per_sec_rolling_max_6",
+    "network_total_bytes_per_sec_rolling_mean_12",
+    "network_total_bytes_per_sec_rolling_std_12",
+    "network_total_bytes_per_sec_rolling_max_12"
+  ],
+  "service_identity_features": [
+    "service_id__adservice",
+    "service_id__cartservice",
+    "service_id__checkoutservice",
+    "service_id__currencyservice",
+    "service_id__emailservice",
+    "service_id__frontendservice",
+    "service_id__paymentservice",
+    "service_id__productcatalogservice",
+    "service_id__recommendationservice",
+    "service_id__shippingservice"
+  ],
+  "feature_order": [
+    "network_receive_bytes_per_sec",
+    "network_transmit_bytes_per_sec",
+    "network_total_bytes_per_sec",
+    "network_receive_share",
+    "network_receive_delta_bytes_per_sec",
+    "network_transmit_delta_bytes_per_sec",
+    "network_total_delta_bytes_per_sec",
+    "network_receive_change_per_sec",
+    "network_transmit_change_per_sec",
+    "network_total_change_per_sec",
+    "network_receive_previous_mean_deviation",
+    "network_transmit_previous_mean_deviation",
+    "network_total_previous_mean_deviation",
+    "topology_in_degree",
+    "topology_out_degree",
+    "neighbor_network_receive_mean",
+    "neighbor_network_transmit_mean",
+    "neighbor_network_total_mean",
+    "network_receive_to_neighbor_ratio",
+    "network_transmit_to_neighbor_ratio",
+    "network_total_to_neighbor_ratio",
+    "network_receive_bytes_per_sec_rolling_mean_3",
+    "network_receive_bytes_per_sec_rolling_std_3",
+    "network_receive_bytes_per_sec_rolling_max_3",
+    "network_receive_bytes_per_sec_rolling_mean_6",
+    "network_receive_bytes_per_sec_rolling_std_6",
+    "network_receive_bytes_per_sec_rolling_max_6",
+    "network_receive_bytes_per_sec_rolling_mean_12",
+    "network_receive_bytes_per_sec_rolling_std_12",
+    "network_receive_bytes_per_sec_rolling_max_12",
+    "network_transmit_bytes_per_sec_rolling_mean_3",
+    "network_transmit_bytes_per_sec_rolling_std_3",
+    "network_transmit_bytes_per_sec_rolling_max_3",
+    "network_transmit_bytes_per_sec_rolling_mean_6",
+    "network_transmit_bytes_per_sec_rolling_std_6",
+    "network_transmit_bytes_per_sec_rolling_max_6",
+    "network_transmit_bytes_per_sec_rolling_mean_12",
+    "network_transmit_bytes_per_sec_rolling_std_12",
+    "network_transmit_bytes_per_sec_rolling_max_12",
+    "network_total_bytes_per_sec_rolling_mean_3",
+    "network_total_bytes_per_sec_rolling_std_3",
+    "network_total_bytes_per_sec_rolling_max_3",
+    "network_total_bytes_per_sec_rolling_mean_6",
+    "network_total_bytes_per_sec_rolling_std_6",
+    "network_total_bytes_per_sec_rolling_max_6",
+    "network_total_bytes_per_sec_rolling_mean_12",
+    "network_total_bytes_per_sec_rolling_std_12",
+    "network_total_bytes_per_sec_rolling_max_12",
+    "service_id__adservice",
+    "service_id__cartservice",
+    "service_id__checkoutservice",
+    "service_id__currencyservice",
+    "service_id__emailservice",
+    "service_id__frontendservice",
+    "service_id__paymentservice",
+    "service_id__productcatalogservice",
+    "service_id__recommendationservice",
+    "service_id__shippingservice"
+  ],
+  "rolling_windows": [
+    3,
+    6,
+    12
+  ],
+  "rolling_statistics": [
+    "mean",
+    "std",
+    "max"
+  ],
+  "rolling_semantics": "Rolling windows include the current observation. Windows are measured in observations, not seconds.",
+  "previous_mean_semantics": "Previous mean uses only preceding observations. The current observation is excluded. The preceding window contains at most 12 observations.",
+  "network_source_semantics": "RE2-OB network RX/TX source columns are treated as already-computed per-scrape byte-rate observations in bytes/sec. No counter differencing is applied to these source values. Live inference must derive equivalent rates from cAdvisor cumulative counters using counter differences divided by actual elapsed seconds, with counter-reset handling.",
+  "timestamp_alignment": "Each service time series is independently derived. Timestamps are rounded to six decimal places to canonicalize floating-point representations. All services within an experiment must have identical canonical timestamp sets. Exact timestamp matching is used. No nearest-time matching, interpolation, or graph pooling is performed. Experiments may have different recording lengths; all available complete snapshots are retained.",
+  "graph_semantics": "Directed topology is used for in-degree and out-degree. Neighbor network means use the union of incoming and outgoing neighbors.",
+  "neighbor_ratio_semantics": "Node rate divided by the corresponding neighbor mean. A zero ratio is emitted when the neighbor mean is zero.",
+  "receive_share_semantics": "RX divided by RX plus TX. Zero is emitted when total network rate is zero.",
+  "label_semantics": "1 iff service_name equals root_cause_service and timestamp >= inject_time_relative. Only the root-cause service is labelled anomalous.",
+  "service_mapping": "Each service time series is independently sorted and derived. Only exact common timestamps are used to construct complete graph snapshots.",
+  "rows": 85460,
+  "graph_snapshots": 8546,
+  "experiments": 20,
+  "experiment_repetitions": 60,
+  "snapshot_distribution": {
+    "93": 1,
+    "101": 1,
+    "144": 58
+  },
+  "snapshots_per_experiment": [
+    {
+      "experiment_id": "checkoutservice_cpu",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_cpu",
+      "rep": 2,
+      "snapshots": 93
+    },
+    {
+      "experiment_id": "checkoutservice_cpu",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_delay",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_delay",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_delay",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_loss",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_loss",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_loss",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_mem",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "checkoutservice_mem",
+      "rep": 2,
+      "snapshots": 101
+    },
+    {
+      "experiment_id": "checkoutservice_mem",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_cpu",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_cpu",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_cpu",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_delay",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_delay",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_delay",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_loss",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_loss",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_loss",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_mem",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_mem",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "currencyservice_mem",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_cpu",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_cpu",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_cpu",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_delay",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_delay",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_delay",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_loss",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_loss",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_loss",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_mem",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_mem",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "emailservice_mem",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_cpu",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_cpu",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_cpu",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_delay",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_delay",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_delay",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_loss",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_loss",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_loss",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_mem",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_mem",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "productcatalogservice_mem",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_cpu",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_cpu",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_cpu",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_delay",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_delay",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_delay",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_loss",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_loss",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_loss",
+      "rep": 3,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_mem",
+      "rep": 1,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_mem",
+      "rep": 2,
+      "snapshots": 144
+    },
+    {
+      "experiment_id": "recommendationservice_mem",
+      "rep": 3,
+      "snapshots": 144
+    }
+  ],
+  "label_counts": {
+    "0": 81234,
+    "1": 4226
+  },
+  "experiment_reports": [
+    {
+      "experiment_id": "productcatalogservice_cpu",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_cpu",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_cpu",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_mem",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_mem",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_mem",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_delay",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_delay",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_delay",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_loss",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_loss",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "productcatalogservice_loss",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_cpu",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_cpu",
+      "rep": 2,
+      "snapshots": 93,
+      "node_rows": 930,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_cpu",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_mem",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_mem",
+      "rep": 2,
+      "snapshots": 101,
+      "node_rows": 1010,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_mem",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_delay",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_delay",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_delay",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_loss",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_loss",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "checkoutservice_loss",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_cpu",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_cpu",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_cpu",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_mem",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_mem",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_mem",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_delay",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_delay",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_delay",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_loss",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_loss",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "currencyservice_loss",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_cpu",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_cpu",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_cpu",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_mem",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_mem",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_mem",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_delay",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_delay",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_delay",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_loss",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_loss",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "emailservice_loss",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_cpu",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_cpu",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_cpu",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_mem",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_mem",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_mem",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_delay",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_delay",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_delay",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_loss",
+      "rep": 1,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_loss",
+      "rep": 2,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    },
+    {
+      "experiment_id": "recommendationservice_loss",
+      "rep": 3,
+      "snapshots": 144,
+      "node_rows": 1440,
+      "status": "success"
+    }
+  ],
+  "skipped_experiments": [],
+  "failed_experiments": []
+}
