@@ -70,7 +70,6 @@ build/
 /mlse/layer3_infrastructure/scripts/inject_layer3_anomalies.py
 /mlse/layer3_infrastructure/scripts/train_layer3.py
 /mlse/layer3_infrastructure/scripts/train_layer3_2.py
-/mlse/live_integration_v2/config/re2ob_topology.json
 
 # Historical build reports and generated diagnostics
 /BUILD_VERIFICATION*.md
@@ -107,7 +106,7 @@ __pycache__/
 # Logs and generated runtime data
 logs/
 runtime_data/
-runtime/
+
 *.log
 
 # Development and training-validation utilities

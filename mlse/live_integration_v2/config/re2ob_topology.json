@@ -1,0 +1,72 @@
+{
+  "services": [
+    "adservice",
+    "cartservice",
+    "checkoutservice",
+    "currencyservice",
+    "emailservice",
+    "frontendservice",
+    "paymentservice",
+    "productcatalogservice",
+    "recommendationservice",
+    "shippingservice"
+  ],
+  "edges": [
+    {
+      "source": "checkoutservice",
+      "target": "cartservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "currencyservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "emailservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "paymentservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "productcatalogservice"
+    },
+    {
+      "source": "checkoutservice",
+      "target": "shippingservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "adservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "cartservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "checkoutservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "currencyservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "productcatalogservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "recommendationservice"
+    },
+    {
+      "source": "frontendservice",
+      "target": "shippingservice"
+    },
+    {
+      "source": "recommendationservice",
+      "target": "productcatalogservice"
+    }
+  ]
+}
